@@ -40,7 +40,7 @@ git config --global --list
 
 This command lists all the global git settings someone would configure on their computer
 
-#### What I Learned
+### What I Learned
 This part wasn't just setting up software. I was entablishing my digital identity on my device. The details i attached would be attached to every commit that would become my professional signature. The choice of changing my branch name also taught me about Gits evolution and that word choices matter even in programming
 
 ### Challenge Faced
@@ -48,6 +48,41 @@ Initially i did not understand why i had to configure these settings locally and
 
 ### Key Insight 
 Git Configuration is about establishing your identity. Well configured settings are very important because they show professional practices from the very first commit
+
+## Chapter 2: Git Commits
+My first exercise creating the hello/ directory contained a few lessons. 
+```bash
+git init
+```
+The simple act of running this command transformed my directory into a repository a space where all your changes could be
+- tracked
+- understood
+- reversed
+
+### My Workflow
+```bash
+mkdir work
+cd work
+mkdir hello
+cd hello
+touch hello.sh
+nano hello.sh
+echo "Hello, World"
+git init
+git commit -m "first change"
+```
+### What I Learned
+Commits are crucial because they create a clear history of changes. Each commit tracks what was changed, why it was changed and when. This makes it so much easier to track debug issues and track progress. They allow collaboration safely by isolating work into small manageable steps where changes can be reviewed/tested. In short they make developement well organized, reversible and collaborative which are all essential to build
+
+### Challenge Faced
+This exercise required two separate commits for different parts of the same file. One of them was for a comment change and the other was the logic change. This taught me that each commit should represent one logical change which makes the history easier to review understand and even revent if needed
+
+
+
+
+
+
+
 
 
 

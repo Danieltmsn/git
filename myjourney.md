@@ -1,0 +1,54 @@
+# My Git Journey
+
+## How I Started
+
+In this file i will be documenting my whole journey learning git as a 21 year old with minimal experience
+
+Here is how it all began:
+
+I had used git before starting this project but i only knew the basic commands
+* add
+* commit
+* push
+* and a few more...
+       
+During our two week christmas break i decided to learn git because it was becoming daily routine on campus. I opted in for a 40 hour git course on Coursera and studied daily for about 3-4 hours before starting this project. I can definintely say that i learned a lot which made this project way easier for me to complete. Although i learned a lot more in the course i will be documenting in detail only the topics within the zone01 project.
+
+## Chapter 1: Git Setup
+
+### Initial Configuration
+
+The journey began with a figuring out how to install Git on my MacBook device. I quickly learned a few things about **brew** which is a packet manager and after setting it up i used this command to install git
+```bash
+brew install git
+```
+
+After setting up git on my system i went through the cofiguration process
+
+```bash
+git config --global user.name "Daniel Tymoshenko"
+git config --global user.email "danieltymoshenko@gmail.com"
+git config --global core.editor "nano"
+git config --global init.defaultBranch "main"
+```
+
+After manually setting up my details/preferences i wanted to be able to check them
+
+```bash
+git config --global --list
+```
+
+This command lists all the global git settings someone would configure on their computer
+
+#### What I Learned
+This part wasn't just setting up software. I was entablishing my digital identity on my device. The details i attached would be attached to every commit that would become my professional signature. The choice of changing my branch name also taught me about Gits evolution and that word choices matter even in programming
+
+### Challenge Faced
+Initially i did not understand why i had to configure these settings locally and globally. After some research i understood that global settings are applied to all repositories on my computer while local settings are only applied to one specific repo. This was important to undertand in case a project needs different rules
+
+### Key Insight 
+Git Configuration is about establishing your identity. Well configured settings are very important because they show professional practices from the very first commit
+
+
+
+

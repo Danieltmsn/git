@@ -102,6 +102,40 @@ Learning and seeing all the different options of the **log command** i was a lit
 - **--stat** Summary of changes per file are also shown
 - **-p** Examining exact code changes
 
+## Chapter 4: Check It Out
+
+### Navigating Through History
+The Git checkout commands
+```bash
+git checkout HEAD~2 #Go back two commits 
+git checkout v1-beta #Visit a tagged version
+git checkout -- hello.sh #Discard uncommited changes
+```
+
+### What I Learned
+
+I learned that git checkout lets developers safely switch between branches and commits of a project. This allows you to test features or even inspect past stats of the code without affecting current work. By checking out branches or commits you can experiment freely. My favorite command that i now use daily is:
+```bash
+git checkout <commit-hash>
+```
+This command makes you check out the **exact** commit that you inputed. You can always find the exact commit hash by using:
+```bash
+git log
+```
+
+### Challenge Faced
+This lesson was the most helpful so far combined with **Chapter 3**. I did not face many challenges but the one challenge i faced was returning to the present.
+```bash
+git checkout main
+```
+I was trying to return to the present with this command but it was not letting me. I panicked because i thought i broke my whole repo but i did some research and turns out my branch was called **master** and **not** main. I am glad i faced this simple challenge because i also learned how to check and even change my branch name
+
+### Pro Tip Learned 
+Always run **git status** after using git checkout since you can accidentally make changes while in detached HEAD state
+
+
+
+
 
 
 

@@ -133,6 +133,47 @@ I was trying to return to the present with this command but it was not letting m
 ### Pro Tip Learned 
 Always run **git status** after using git checkout since you can accidentally make changes while in detached HEAD state
 
+## Chapter 5: Git Tags
+
+You can tag commits to mark project milestones 
+```bash
+git tag v1 #Tags Commit
+git show v1.0 #Examins tag details
+```
+
+### Pro tip 
+You can also use the **checkout** command from Chapter 4 to checkout the exact version
+```bash
+git checkout v1
+```
+
+### What I Learned
+Git Tags are pretty simple. They are used like bookmarks for important milestone commits. I understood very quickly why they are so useful. Imagine working on a big project where there are hundreds of commits and you are able to bookmark your most important milestones instead of scrolling through hundreds of commits. Tags make it easy to return to a version as well with **git checkout**. Tags help organize and track versions cleanly
+
+### Tagging Strategy
+- **v1.0.0**: Major releases (breaking changes)
+- **v1.1.0**: Minor releases (new features, backwards compatible)
+- **v1.1.1**: Patch releases (Fixing Bugs)
+- **beta1**: Beta versions
+
+### Challenge Faced:
+At first i did not understand why tags were even a thing. I felt like it was a useless feature since we already have **git log** and **git commit**
+
+I had this question:
+
+- Why do we need tags if we already have commits
+
+Commits include everything you need 
+- Date
+- Name
+- Hash
+- Message
+
+**So why do we need git tag?**
+
+But then i realized that tags are simply used as bookmarks to mark project updates to keep the repo clean and professional
+
+
 
 
 

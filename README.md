@@ -209,7 +209,7 @@ A bare repository has no working files. Its used as a shared repo for collaborat
 git clone --bare hello hello.git
 ```
 
-###Conclusion 
+### Conclusion 
 This project shows practical Git usage from basic things to more advanced ones. All the requirements were completed with a clear commit history and documented steps ensuring understanding and simplicity
 
 

@@ -173,6 +173,152 @@ Commits include everything you need
 
 But then i realized that tags are simply used as bookmarks to mark project updates to keep the repo clean and professional
 
+## Chapter 6: Changed Your Mind?
+
+### Mistakes Can Be Fixed
+
+I found this section very important because it transformed my fear of mistakes into confidence. 
+
+### Three Stages of Undoing
+1. **Before staging**: git checkout -- filename
+2. **After staging**: git reset HEAD filename
+3. **After commiting**: git revert **or** git reset
+
+### What I Learned
+Git provides us with multiple safety nets. The exercise where I added bad comments, staged them and then cleaned the staging area just taught me the purpose of the staging area. Its a holding area where you can review your changes before commiting them.
+
+### Revert vs Reset
+```bash
+git revert #Creates a new commit that undoes previous changes
+git reset #Moves the branch pointer backwards
+```
+### Challenge Faced
+The most complex exercise for me was tagging a commit as **oops** and then removing commits after **v1**. 
+
+It taught me about:
+
+```bash
+git reset --hard #Go back to v1, discarding later commits
+git reflog # See all reference changes
+```
+
+### Realization
+The reflog is Git's ultimate safety net. Even after **reset --hard** the commits remain in the reflog for 90 days. This eliminated many of my fears of accidental destructive mistakes.
+
+## Chapter 7: Move it
+
+### Structuring Projects
+
+Commands that i had to learn:
+
+```bash
+git mv hello.sh lib/ # Git-tracked move
+git rm --cashed file.txt # Stop tracking but keep it locally
+git clean -fd # Remove untracked files
+```
+
+### What I Learned:
+Git tracks content, not the files. When you move files with Git commands (git mv), Git understands its the same content but in a new location so it preserves the history.
+
+### Challenges Faced 
+Personally this was one of the hardest lessons to understand for me. Understanding **git clean** was a bit tricky as well. 
+
+```bash
+git clean -f # Remove untracked files
+git clean -fd # Remove untracked files and directories
+git clean -n # Show what would be removed
+```
+
+**git clean** is used to remove untracked files from your working directory.
+
+### Mistakes I Made 
+When i was testing what **git clean** did i lost a few temp files i had for testing purposes.
+
+**What I Should Have Done**
+I should have used **git clean -n** to preview the files that i want to clean. Never run **git clean -f** like i did because the files can never be recovered since they are not tracked by git. Always make sure to track the files you want to keep. Painful but valuable lesson.
+
+### Key Insight
+Always use **git clean -n** to see what will be removed, you never want to lose your precious files on accident.
+
+## Chapter 8: Blobs, Trees and Commits 
+
+Exploring the .git/ directory was so confusing. It was like opening the hood of a car and knowing almost nothing about cars. I accessed the .git/ directory by first locating it and then using **ls -a** to make sure its there. There were so many directories inside it and after exploring for a while it felt like a never ending chaos. 
+
+I was greeted by a lot of directories like:
+- config
+- hooks
+- info
+- refs
+- objects
+
+and a lot more...
+
+The more i explore the more i understand but its still so confusing. So many things are familiar but some are **just not**
+
+### What I Learned:
+
+1. **Blobs**: File Contents
+2. **Trees**: Directory Structures
+3. **Commits**: Snapshots (author, messages)
+
+From what i understood:
+
+**Blobs** store the contents of files but they do not include folder/file names or some kind of structure its just the raw data of the file
+
+**Trees** are like folder snapshots. It tells git which files exist, their names and where they are located. A tree connects folders to files and other folders showing the project's structure
+
+**Commits** are snapshots of the project. I learned about them in Chapter 2. They include author, message, and a timestamp forming the projects history
+
+### Challenges Faced
+The exercise that required me to find the latest hash and then dump directory trees took me a long time to understand. But after doing some research and playing around with the **git ls-tree** command helped me visualize it
+
+```bash
+git ls-tree HEAD # Show tree for latest commit
+git ls-tree HEAD lib/ # Show tree for lib directory 
+```
+
+## Chapter 9: Branching
+
+### The Freedom to Experiment
+
+Branching transformed my workflow tremendously
+
+I was so excited to learn about branches. I worked with a few of my zone01 colleagues on some projects but since we are all newbies we havent expirimented with branches much. Its unfortunate because they are so helpful. Its like having multiple workspaces to expiriment on, propose new changes without breaking the main code. You can always switch between them, create new ones and compare the code between them. This teaches organized, safe developement using Git.
+
+```bash
+git branch greet #Create new branch
+git checkout greet #Switch branch
+```
+
+Here are the two basic commands i first learned to operate with branches.
+
+### What I Learned
+Branches are **not** copies of code. They act like seperate workspaces where changes can be tested safely
+
+**Branch Workflow**
+1. Create branch for a new feature
+2. Develop the feature
+3. Test the feature
+4. Merge back when ready
+
+### Challenges faced 
+Understanding on what branch i am at all times. Sometimes i forget to switch branches before committing and it creates a lot of confusion
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

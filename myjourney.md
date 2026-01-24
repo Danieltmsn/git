@@ -87,7 +87,7 @@ git log # Basic history
 git log --oneline # Compact view
 git log --graph --all # Visual branch relationships
 git log --since="2 days ago" # Time-based filtering
-git log -p "hello.sh" # See exacle changes to a file
+git log -p "hello.sh" # See exact changes to a file
 ```
 
 ### What I Learned
@@ -110,7 +110,7 @@ The Git checkout commands
 ```bash
 git checkout HEAD~2 #Go back two commits 
 git checkout v1-beta #Visit a tagged version
-git checkout -- hello.sh #Discard uncommited changes
+git checkout -- hello.sh #Discard uncommitted changes
 ```
 
 ### What I Learned
@@ -119,7 +119,7 @@ I learned that git checkout lets developers safely switch between branches and c
 ```bash
 git checkout <commit-hash>
 ```
-This command makes you check out the **exact** commit that you inputed. You can always find the exact commit hash by using:
+This command makes you check out the **exact** commit that you inputted. You can always find the exact commit hash by using:
 ```bash
 git log
 ```
@@ -183,7 +183,7 @@ I found this section very important because it transformed my fear of mistakes i
 ### Three Stages of Undoing
 1. **Before staging**: git checkout -- filename
 2. **After staging**: git reset HEAD filename
-3. **After commiting**: git revert **or** git reset
+3. **After committing**: git revert **or** git reset
 
 ### What I Learned
 Git provides us with multiple safety nets. The exercise where I added bad comments, staged them, and then cleaned the staging area taught me the purpose of the staging area. It's a holding area where you can review your changes before committing them.
@@ -205,6 +205,7 @@ git reflog # See all reference changes
 
 ### Realization
 The reflog is Git's ultimate safety net. Even after **reset --hard**, the commits remain in the reflog for 90 days. This eliminates many of my fears of accidental destructive mistakes.
+
 ## Chapter 7: Move it
 
 ### Structuring Projects
@@ -213,7 +214,7 @@ Commands that i had to learn:
 
 ```bash
 git mv hello.sh lib/ # Git-tracked move
-git rm --cashed file.txt # Stop tracking but keep it locally
+git rm --cached file.txt # Stop tracking but keep it locally
 git clean -fd # Remove untracked files
 ```
 
@@ -336,7 +337,7 @@ git rebase main #replay greet commits on updated main
 **Rebase** creates a linear history, which is cleaner, but it rewrites history (good for local branches).
 
 ## Chapter 11: Local and Remote Repositories
-Without some of these commands its impossible to collaborate 
+Without some of these commands it's impossible to collaborate 
 ```bash
 git remote add origin <url> #Connect to remote
 git remote -v #check where you are connected

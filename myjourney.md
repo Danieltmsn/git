@@ -69,6 +69,7 @@ touch hello.sh
 nano hello.sh
 echo "Hello, World"
 git init
+git add . 
 git commit -m "first change"
 ```
 ### What I Learned
@@ -303,6 +304,115 @@ Branches are **not** copies of code. They act like seperate workspaces where cha
 
 ### Challenges faced 
 Understanding on what branch i am at all times. Sometimes i forget to switch branches before committing and it creates a lot of confusion
+
+
+## Chapter 10: Conflicts, merging and rebasing
+
+Merges were once terrifying, but here is what i learned:
+
+### The Conflict Scenario:
+```bash
+git checkout greet
+git merge main #Conflict happens
+#Conflict happens in hello.sh
+```
+
+**What should you do in this scenario?**
+1. Identify what files conflicted(use git status)
+2. Examine the differences (git diff)
+3. Edit the files 
+4. Mark as resolved
+5. Complete the merge (git commit)
+
+### The Rebase Alternative
+Rebasing rewrites history by applying commits on top of another branch
+```bash
+git checkout greet
+git rebase main #replay greet commits on updated main
+```
+
+### Challenge Faced
+**When do i merge or rebase?**
+
+**Merge** preserves history and shows collaboration timeline(good for branches that are shared)
+
+**Rebase** creates a linear history, cleaner but it rewrites history(good for local branches)
+
+## Chapter 11: Local and Remote Repositories
+Without some of these commands its impossible to collaborate 
+```bash
+git remote add origin <url> #Connect to remote
+git remote -v #check where you are connected
+git remote remove origin #Remove remote
+git fetch origin #Download without merging
+```
+
+and a lot more...
+
+### What I Learned
+A local repository lives on your computer and lets me work, commit and experiment safely by myself. A remote repository is just a shared version of a project and it gets stored online so people can collaborate and backup.
+
+### Challenge Faced
+**Understanding fetch/merge/pull**
+I would say that i got very confused about what the difference was between **git pull** and **git fetch**. In my mind they did the same thing but there is a difference. 
+
+**git fetch** updates info about the repote
+
+**git pull** changes your branch immediately
+
+### Audit Question 
+
+**What is the single git command equivalent to what you did before to bring changes from remote to local main branch?**
+
+```bash
+git pull origin main
+```
+
+### A Few Skills Developed
+- Adding multiple remotes(origin, upstream)
+- Renaming remotes
+- Changing the URL of a remote
+- Inspecting remote details (git remote show origin)
+
+## Chapter 12: Bare Repositories
+
+Here are a few commands that i used to understand how git repositories work
+```bash
+git clone --bare hello hello.git #Create bare repository
+git remote add shared ../hello.git #Add as remote
+git push shared main # Push to bare repo
+```
+
+### What I Learned
+Bare repositories have no working files. They only store commit history and branches. They are used as a shared repo where people can push and pull.
+
+### Challenges I Faced
+One of the biggest challenges i faced was trying to understand why everyone needs their own local repo. I have found very helpful using branches so i started wondering why we can't just work on the same remote. But then i kind of started understanding that bare repos are meant to be used as a library to store commits. I can now confidently say that bare repos prevent chaos in collaboration
+
+## The End
+After completing this Zone01 exercise, taking a 40 hour Coursera course and writing 12 chapters about Git, I finally feel like I'm starting to understand a lot more how powerful Git actually is in so many different ways. This project took me a whopping 18 days to complete(mainly because of the 40 hour course) **but it was so worth it**. Working on projects now is so much easier now. It was a bit confusing at first but it all makes sense now. I know one thing for a fact, Git will be a major tool in my future career, and by mastering it feels like i unlocked a whole new level of **Freedom**, **Professionalism** and **Contribution**. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -2,28 +2,28 @@
 
 ## How I Started
 
-In this file i will be documenting my whole journey learning git as a 21 year old with minimal experience
+In this file, I will be documenting my whole journey of learning Git as a 21-year-old with minimal experience.
 
 Here is how it all began:
 
-I had used git before starting this project but i only knew the basic commands
+I had used Git before starting this project but I only knew the basic commands
 * add
 * commit
 * push
 * and a few more...
        
-During our two week christmas break i decided to learn git because it was becoming daily routine on campus. I opted in for a 40 hour git course on Coursera and studied daily for about 3-4 hours before starting this project. I can definintely say that i learned a lot which made this project way easier for me to complete. Although i learned a lot more in the course i will be documenting in detail only the topics within the zone01 project.
+During our two-week Christmas break, I decided to learn Git because it was becoming a daily routine on campus. I enrolled in a 40-hour Git course on Coursera and studied daily for about 3-4 hours before starting this project. I can definitely say that I learned a lot, which made this project much easier for me to complete. Although I learned a lot more in the course, I will document in detail only the topics within the Zone01 project.
 
 ## Chapter 1: Git Setup
 
 ### Initial Configuration
 
-The journey began with a figuring out how to install Git on my MacBook device. I quickly learned a few things about **brew** which is a packet manager and after setting it up i used this command to install git
+The journey began with figuring out how to install Git on my MacBook. I quickly learned a few things about **brew**, which is a package manager, and after setting it up, I used this command to install Git.
 ```bash
 brew install git
 ```
 
-After setting up git on my system i went through the cofiguration process
+After setting up Git on my system, I went through the configuration process.
 
 ```bash
 git config --global user.name "Daniel Tymoshenko"
@@ -32,22 +32,22 @@ git config --global core.editor "nano"
 git config --global init.defaultBranch "main"
 ```
 
-After manually setting up my details/preferences i wanted to be able to check them
+After manually setting up my details/preferences, I wanted to be able to check them.
 
 ```bash
 git config --global --list
 ```
 
-This command lists all the global git settings someone would configure on their computer
+This command lists all the global Git settings someone would configure on their computer.
 
 ### What I Learned
-This part wasn't just setting up software. I was entablishing my digital identity on my device. The details i attached would be attached to every commit that would become my professional signature. The choice of changing my branch name also taught me about Gits evolution and that word choices matter even in programming
+This part wasn't just setting up software. I was establishing my digital identity on my device. The details I attached would be linked to every commit that would become my professional signature. The choice of changing my branch name also taught me about Git's evolution and that word choices matter, even in programming.
 
 ### Challenge Faced
-Initially i did not understand why i had to configure these settings locally and globally. After some research i understood that global settings are applied to all repositories on my computer while local settings are only applied to one specific repo. This was important to undertand in case a project needs different rules
+Initially, I did not understand why I had to configure these settings locally and globally. After some research, I understood that global settings are applied to all repositories on my computer, while local settings are only applied to one specific repo. This was important to understand in case a project needs different rules.
 
-### Key Insight 
-Git Configuration is about establishing your identity. Well configured settings are very important because they show professional practices from the very first commit
+### Key Insight
+Git configuration is about establishing your identity. Well-configured settings are very important because they show professional practices from the very first commit.
 
 ## Chapter 2: Git Commits
 My first exercise creating the hello/ directory contained a few lessons. 
@@ -73,10 +73,10 @@ git add .
 git commit -m "first change"
 ```
 ### What I Learned
-Commits are crucial because they create a clear history of changes. Each commit tracks what was changed, why it was changed and when. This makes it so much easier to track debug issues and track progress. They allow collaboration safely by isolating work into small manageable steps where changes can be reviewed/tested. In short they make developement well organized, reversible and collaborative which are all essential to build
+Commits are crucial because they create a clear history of changes. Each commit tracks what was changed, why it was changed, and when. This makes it much easier to track debug issues and monitor progress. They allow collaboration safely by isolating work into small, manageable steps where changes can be reviewed and tested. In short, they make development well-organized, reversible, and collaborative, which are all essential to build.
 
 ### Challenge Faced
-This exercise required two separate commits for different parts of the same file. One of them was for a comment change and the other was the logic change. This taught me that each commit should represent one logical change which makes the history easier to review understand and even revent if needed
+This exercise required two separate commits for different parts of the same file. One of them was for a comment change, and the other was for the logic change. This taught me that each commit should represent one logical change, which makes the history easier to review, understand, and even revert if needed.
 
 ## Chapter 3: Exploring History
 
@@ -91,10 +91,10 @@ git log -p "hello.sh" # See exacle changes to a file
 ```
 
 ### What I Learned
-Git history is basically like your projects evolution. You can see the full history of your project in one place. You can track who mho made changes, when they were made and why. This makes debugging easier because you can find the bug when it was introduced. Overall a good git history is always needed to make the project look clean, professional and have control over the project's history
+Git history is basically like your project's evolution. You can see the full history of your project in one place. You can track who made changes, when they were made, and why. This makes debugging easier because you can find the bug when it was introduced. Overall, a good git history is always needed to make the project look clean, professional, and to have control over the project's history.
 
 ### Challenge Faced:
-Learning and seeing all the different options of the **log command** i was a little overwhelmed. For example when and why should I use --onelin e vs --graph vs --stat?
+Learning and seeing all the different options of the **log command**, I was a little overwhelmed. For example, when and why should I use --oneline vs --graph vs --stat?
 
 **Through practice I learned:**
 
@@ -115,7 +115,7 @@ git checkout -- hello.sh #Discard uncommited changes
 
 ### What I Learned
 
-I learned that git checkout lets developers safely switch between branches and commits of a project. This allows you to test features or even inspect past stats of the code without affecting current work. By checking out branches or commits you can experiment freely. My favorite command that i now use daily is:
+I learned that git checkout lets developers safely switch between branches and commits of a project. This allows you to test features or even inspect past states of the code without affecting current work. By checking out branches or commits, you can experiment freely. My favorite command that I now use daily is:
 ```bash
 git checkout <commit-hash>
 ```
@@ -125,11 +125,11 @@ git log
 ```
 
 ### Challenge Faced
-This lesson was the most helpful so far combined with **Chapter 3**. I did not face many challenges but the one challenge i faced was returning to the present.
+This lesson was the most helpful so far, combined with **Chapter 3**. I did not face many challenges, but the one challenge I faced was returning to the present.
 ```bash
 git checkout main
 ```
-I was trying to return to the present with this command but it was not letting me. I panicked because i thought i broke my whole repo but i did some research and turns out my branch was called **master** and **not** main. I am glad i faced this simple challenge because i also learned how to check and even change my branch name
+I was trying to return to the present with this command, but it was not letting me. I panicked because I thought I broke my whole repo, but I did some research and it turns out my branch was called **master** and **not** main. I am glad I faced this simple challenge because I also learned how to check and even change my branch name.
 
 ### Pro Tip Learned 
 Always run **git status** after using git checkout since you can accidentally make changes while in detached HEAD state
@@ -149,7 +149,7 @@ git checkout v1
 ```
 
 ### What I Learned
-Git Tags are pretty simple. They are used like bookmarks for important milestone commits. I understood very quickly why they are so useful. Imagine working on a big project where there are hundreds of commits and you are able to bookmark your most important milestones instead of scrolling through hundreds of commits. Tags make it easy to return to a version as well with **git checkout**. Tags help organize and track versions cleanly
+Git tags are pretty simple. They are used like bookmarks for important milestone commits. I understood very quickly why they are so useful. Imagine working on a big project where there are hundreds of commits, and you are able to bookmark your most important milestones instead of scrolling through hundreds of commits. Tags make it easy to return to a version as well with **git checkout**. Tags help organize and track versions cleanly.
 
 ### Tagging Strategy
 - **v1.0.0**: Major releases (breaking changes)
@@ -158,7 +158,7 @@ Git Tags are pretty simple. They are used like bookmarks for important milestone
 - **beta1**: Beta versions
 
 ### Challenge Faced:
-At first i did not understand why tags were even a thing. I felt like it was a useless feature since we already have **git log** and **git commit**
+At first I did not understand why tags were even a thing. I felt like it was a useless feature since we already have **git log** and **git commit**
 
 I had this question:
 
@@ -172,7 +172,7 @@ Commits include everything you need
 
 **So why do we need git tag?**
 
-But then i realized that tags are simply used as bookmarks to mark project updates to keep the repo clean and professional
+But then I realized that tags are simply used as bookmarks to mark project updates, keeping the repo clean and professional.
 
 ## Chapter 6: Changed Your Mind?
 
@@ -186,7 +186,7 @@ I found this section very important because it transformed my fear of mistakes i
 3. **After commiting**: git revert **or** git reset
 
 ### What I Learned
-Git provides us with multiple safety nets. The exercise where I added bad comments, staged them and then cleaned the staging area just taught me the purpose of the staging area. Its a holding area where you can review your changes before commiting them.
+Git provides us with multiple safety nets. The exercise where I added bad comments, staged them, and then cleaned the staging area taught me the purpose of the staging area. It's a holding area where you can review your changes before committing them.
 
 ### Revert vs Reset
 ```bash
@@ -204,8 +204,7 @@ git reflog # See all reference changes
 ```
 
 ### Realization
-The reflog is Git's ultimate safety net. Even after **reset --hard** the commits remain in the reflog for 90 days. This eliminated many of my fears of accidental destructive mistakes.
-
+The reflog is Git's ultimate safety net. Even after **reset --hard**, the commits remain in the reflog for 90 days. This eliminates many of my fears of accidental destructive mistakes.
 ## Chapter 7: Move it
 
 ### Structuring Projects
@@ -219,11 +218,10 @@ git clean -fd # Remove untracked files
 ```
 
 ### What I Learned:
-Git tracks content, not the files. When you move files with Git commands (git mv), Git understands its the same content but in a new location so it preserves the history.
+Git tracks content, not the files. When you move files with Git commands (git mv), Git understands it's the same content but in a new location, so it preserves the history.
 
 ### Challenges Faced 
-Personally this was one of the hardest lessons to understand for me. Understanding **git clean** was a bit tricky as well. 
-
+Personally, this was one of the hardest lessons for me to understand. Understanding **git clean** was a bit tricky as well.
 ```bash
 git clean -f # Remove untracked files
 git clean -fd # Remove untracked files and directories
@@ -233,17 +231,17 @@ git clean -n # Show what would be removed
 **git clean** is used to remove untracked files from your working directory.
 
 ### Mistakes I Made 
-When i was testing what **git clean** did i lost a few temp files i had for testing purposes.
+When I was testing what **git clean** did, I lost a few temp files I had for testing purposes.
 
 **What I Should Have Done**
-I should have used **git clean -n** to preview the files that i want to clean. Never run **git clean -f** like i did because the files can never be recovered since they are not tracked by git. Always make sure to track the files you want to keep. Painful but valuable lesson.
+I should have used **git clean -n** to preview the files that I wanted to clean. Never run **git clean -f** like I did because the files can never be recovered since they are not tracked by git. Always make sure to track the files you want to keep. Painful but valuable lesson.
 
 ### Key Insight
-Always use **git clean -n** to see what will be removed, you never want to lose your precious files on accident.
+Always use **git clean -n** to see what will be removed; you never want to lose your precious files by accident.
 
-## Chapter 8: Blobs, Trees and Commits 
+## Chapter 8: Blobs, Trees, and Commits 
 
-Exploring the .git/ directory was so confusing. It was like opening the hood of a car and knowing almost nothing about cars. I accessed the .git/ directory by first locating it and then using **ls -a** to make sure its there. There were so many directories inside it and after exploring for a while it felt like a never ending chaos. 
+Exploring the .git/ directory was so confusing. It was like opening the hood of a car and knowing almost nothing about cars. I accessed the .git/ directory by first locating it and then using **ls -a** to make sure it's there. There were so many directories inside it, and after exploring for a while, it felt like never-ending chaos. 
 
 I was greeted by a lot of directories like:
 - config
@@ -254,7 +252,7 @@ I was greeted by a lot of directories like:
 
 and a lot more...
 
-The more i explore the more i understand but its still so confusing. So many things are familiar but some are **just not**
+The more I explore, the more I understand, but it's still so confusing. So many things are familiar, but some are **just not**.
 
 ### What I Learned:
 
@@ -262,17 +260,16 @@ The more i explore the more i understand but its still so confusing. So many thi
 2. **Trees**: Directory Structures
 3. **Commits**: Snapshots (author, messages)
 
-From what i understood:
+From what I understood:
 
-**Blobs** store the contents of files but they do not include folder/file names or some kind of structure its just the raw data of the file
+**Blobs** store the contents of files, but they do not include folder/file names or any kind of structure; it's just the raw data of the file.
 
-**Trees** are like folder snapshots. It tells git which files exist, their names and where they are located. A tree connects folders to files and other folders showing the project's structure
+**Trees** are like folder snapshots. They tell Git which files exist, their names, and where they are located. A tree connects folders to files and other folders, showing the project's structure.
 
-**Commits** are snapshots of the project. I learned about them in Chapter 2. They include author, message, and a timestamp forming the projects history
+**Commits** are snapshots of the project. I learned about them in Chapter 2. They include the author, message, and a timestamp, forming the project's history.
 
 ### Challenges Faced
-The exercise that required me to find the latest hash and then dump directory trees took me a long time to understand. But after doing some research and playing around with the **git ls-tree** command helped me visualize it
-
+The exercise that required me to find the latest hash and then dump directory trees took me a long time to understand. However, after doing some research and playing around with the **git ls-tree** command, I was able to visualize it.
 ```bash
 git ls-tree HEAD # Show tree for latest commit
 git ls-tree HEAD lib/ # Show tree for lib directory 
@@ -282,33 +279,33 @@ git ls-tree HEAD lib/ # Show tree for lib directory
 
 ### The Freedom to Experiment
 
-Branching transformed my workflow tremendously
+Branching transformed my workflow tremendously.
 
-I was so excited to learn about branches. I worked with a few of my zone01 colleagues on some projects but since we are all newbies we havent expirimented with branches much. Its unfortunate because they are so helpful. Its like having multiple workspaces to expiriment on, propose new changes without breaking the main code. You can always switch between them, create new ones and compare the code between them. This teaches organized, safe developement using Git.
+I was so excited to learn about branches. I worked with a few of my zone01 colleagues on some projects, but since we are all newbies, we haven't experimented with branches much. It's unfortunate because they are so helpful. It's like having multiple workspaces to experiment on, propose new changes without breaking the main code. You can always switch between them, create new ones, and compare the code between them. This teaches organized, safe development using Git.
 
 ```bash
 git branch greet #Create new branch
 git checkout greet #Switch branch
 ```
 
-Here are the two basic commands i first learned to operate with branches.
+Here are the two basic commands I first learned to operate with branches.
 
 ### What I Learned
-Branches are **not** copies of code. They act like seperate workspaces where changes can be tested safely
+Branches are **not** copies of code. They act like separate workspaces where changes can be tested safely.
 
 **Branch Workflow**
-1. Create branch for a new feature
+1. Create a branch for a new feature
 2. Develop the feature
 3. Test the feature
 4. Merge back when ready
 
-### Challenges faced 
-Understanding on what branch i am at all times. Sometimes i forget to switch branches before committing and it creates a lot of confusion
+### Challenges Faced 
+Understanding which branch I am on at all times. Sometimes I forget to switch branches before committing, and it creates a lot of confusion.
 
 
 ## Chapter 10: Conflicts, merging and rebasing
 
-Merges were once terrifying, but here is what i learned:
+Merges were once terrifying, but here is what I learned:
 
 ### The Conflict Scenario:
 ```bash
@@ -332,11 +329,11 @@ git rebase main #replay greet commits on updated main
 ```
 
 ### Challenge Faced
-**When do i merge or rebase?**
+**When do I merge or rebase?**
 
-**Merge** preserves history and shows collaboration timeline(good for branches that are shared)
+**Merge** preserves history and shows the collaboration timeline (good for branches that are shared).
 
-**Rebase** creates a linear history, cleaner but it rewrites history(good for local branches)
+**Rebase** creates a linear history, which is cleaner, but it rewrites history (good for local branches).
 
 ## Chapter 11: Local and Remote Repositories
 Without some of these commands its impossible to collaborate 
@@ -350,19 +347,19 @@ git fetch origin #Download without merging
 and a lot more...
 
 ### What I Learned
-A local repository lives on your computer and lets me work, commit and experiment safely by myself. A remote repository is just a shared version of a project and it gets stored online so people can collaborate and backup.
+A local repository lives on your computer and lets me work, commit, and experiment safely by myself. A remote repository is just a shared version of a project, and it gets stored online so people can collaborate and back up.
 
 ### Challenge Faced
-**Understanding fetch/merge/pull**
-I would say that i got very confused about what the difference was between **git pull** and **git fetch**. In my mind they did the same thing but there is a difference. 
+**Understanding fetch/merge/pull**  
+I would say that I got very confused about what the difference was between **git pull** and **git fetch**. In my mind, they did the same thing, but there is a difference.
 
-**git fetch** updates info about the repote
+**git fetch** updates info about the remote.
 
-**git pull** changes your branch immediately
+**git pull** changes your branch immediately.
 
-### Audit Question 
+### Audit Question
 
-**What is the single git command equivalent to what you did before to bring changes from remote to local main branch?**
+**What is the single git command equivalent to what you did before to bring changes from the remote to the local main branch?**
 
 ```bash
 git pull origin main
@@ -376,7 +373,7 @@ git pull origin main
 
 ## Chapter 12: Bare Repositories
 
-Here are a few commands that i used to understand how git repositories work
+Here are a few commands that I used to understand how Git repositories work.
 ```bash
 git clone --bare hello hello.git #Create bare repository
 git remote add shared ../hello.git #Add as remote
@@ -387,11 +384,10 @@ git push shared main # Push to bare repo
 Bare repositories have no working files. They only store commit history and branches. They are used as a shared repo where people can push and pull.
 
 ### Challenges I Faced
-One of the biggest challenges i faced was trying to understand why everyone needs their own local repo. I have found very helpful using branches so i started wondering why we can't just work on the same remote. But then i kind of started understanding that bare repos are meant to be used as a library to store commits. I can now confidently say that bare repos prevent chaos in collaboration
+One of the biggest challenges I faced was trying to understand why everyone needs their own local repo. I found it very helpful to use branches, so I started wondering why we can't just work on the same remote. But then I kind of started understanding that bare repos are meant to be used as a library to store commits. I can now confidently say that bare repos prevent chaos in collaboration.
 
 ## The End
-After completing this Zone01 exercise, taking a 40 hour Coursera course and writing 12 chapters about Git, I finally feel like I'm starting to understand a lot more how powerful Git actually is in so many different ways. This project took me a whopping 18 days to complete(mainly because of the 40 hour course) **but it was so worth it**. Working on projects now is so much easier now. It was a bit confusing at first but it all makes sense now. I know one thing for a fact, Git will be a major tool in my future career, and by mastering it feels like i unlocked a whole new level of **Freedom**, **Professionalism** and **Contribution**. 
-
+After completing this Zone01 exercise, taking a 40-hour Coursera course, and writing 12 chapters about Git, I finally feel like I'm starting to understand a lot more about how powerful Git actually is in so many different ways. This project took me a whopping 18 days to complete (mainly because of the 40-hour course), **but it was so worth it**. Working on projects now is so much easier. It was a bit confusing at first, but it all makes sense now. I know one thing for a fact: Git will be a major tool in my future career, and by mastering it, it feels like I've unlocked a whole new level of **Freedom**, **Professionalism**, and **Contribution**.
 
 
 

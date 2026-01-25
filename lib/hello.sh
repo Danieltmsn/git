@@ -1,6 +1,7 @@
 #!/bin/bash
 
-echo "What's your name"
-read my_name
+# Default is World
+# Author: Daniel Tymoshenko (danieltymoshenko@gmail.com)
+name=${1:-"World"}
 
-echo "Hello, $my_name"
+echo "Hello, $name"

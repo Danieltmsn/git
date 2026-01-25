@@ -12,6 +12,21 @@ myjourney.md
 README.md
 ```
 
+### Commit Tree Diagram
+*   (main) Add README
+|
+*   Add Makefile
+|
+*   Move hello.sh to lib/
+|
+| * (greet) Update Makefile comment
+| |
+| * Update hello.sh to use greeter
+| |
+| * Add greeter function
+|/
+*   Various previous commits
+
 
 ### Git Commits to Commit 
 

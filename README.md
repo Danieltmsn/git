@@ -12,6 +12,7 @@ myjourney.md
 README.md
 ```
 
+<<<<<<< HEAD
 ### Commit Tree Diagram
 *   (main) Add README
 |
@@ -27,6 +28,8 @@ README.md
 |/
 *   Various previous commits
 
+=======
+>>>>>>> 392f91713a066ae268d9fd937c930febaf151383
 
 ### Git Commits to Commit 
 

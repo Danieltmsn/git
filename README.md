@@ -233,3 +233,4 @@ This project shows practical Git usage from basic things to more advanced ones. 
 
 
 
+This is the Hello World example from the git project. (changed in the original)

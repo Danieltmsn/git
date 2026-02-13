@@ -32,6 +32,7 @@ cd hello #go in the file
 ```bash
 touch hello.sh #create file
 nano hello.sh #open and edit file
+#type "Hello World" in nano
 ```
 
 #### Did the student initialize a Git repository in the hello directory?
@@ -47,6 +48,10 @@ git status #check status of repository
 #### Did the student modify the hello.sh file content with the provided echo "Hello, $1"?
 ```bash
 nano hello.sh #open and edit file
+#!/bin/bash
+#name=${1:-"World"}
+#echo "Hello, $name"
+
 ```
 
 #### Did the student stage the modified hello.sh file, commit the changes to the repository, and ensure that the working tree is clean afterward?
@@ -59,7 +64,29 @@ git push #pushes commits to the remote repository
 
 **Answer:** Yes this can be verified using:
 ```bash
+#first commit
+nano hello.sh
+git add hello.sh
+git commit -m "update"
+
+#!/bin/bash
+# Default is World
+# name=${1:-"World"}
+# echo "Hello, $name"
+
+
+nano hello.sh
+git add hello.sh
+git commitn -m "second update"
 git log #shows logs
+
+#!/bin/bash
+# Default is World
+# Author: Daniel Tymoshenko (danieltymoshenko@gmail.com)
+# name=${1:-"World"}
+# echo "Hello, $name"
+
+
 ```
 
 **You should be able to see:**
@@ -70,7 +97,7 @@ git log #shows logs
 
 **Yes this can be vefiried with:**
 ```bash
-git log #shows logs
+git log --oneline #shows logs
 ```
 
 ### History

@@ -189,9 +189,9 @@ git log --all --graph --oneline
 
 #### Did the student add author information to the file and commit the changes?
 ```bash
-git checkout f85abe4 hello.sh      # Go back to the first commit
-cat hello.sh                        # See the content
-git checkout master hello.sh        # Return to latest working version
+git log --oneline 
+git show fc0822a
+
 ```
 
 #### Did the student update the file to include the author email without making a new commit, but included the change in the last commit?
